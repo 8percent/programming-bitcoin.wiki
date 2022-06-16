@@ -23,5 +23,6 @@
 
 ## 참고 싸이트 
 
+- [Sha256 Algorithm Explained](https://sha256algorithm.com/)
 - [Blockchain Demo](https://andersbrownworth.com/blockchain/)
 - [Blockchain Demo: Public, Private Key and Signing](https://andersbrownworth.com/blockchain/public-private-keys/)
