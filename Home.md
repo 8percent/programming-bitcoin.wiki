@@ -20,3 +20,8 @@
 | 2022년 8월 11일(목)   | 12장 블룸 필터 | 소병훈     |
 | 2022년 8월 18일(목)   | 13장 세그윗 | 이호성     |
 | 2022년 8월 25일(목)   | 14장 고급 주제 및 다음 단계 | 이민정     |
+
+## 참고 싸이트 
+
+- [Blockchain Demo](https://andersbrownworth.com/blockchain/)
+- [Blockchain Demo: Public, Private Key and Signing](https://andersbrownworth.com/blockchain/public-private-keys/)
