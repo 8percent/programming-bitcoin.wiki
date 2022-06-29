@@ -27,3 +27,8 @@
 - [Blockchain Demo](https://andersbrownworth.com/blockchain/)
 - [Blockchain Demo: Public, Private Key and Signing](https://andersbrownworth.com/blockchain/public-private-keys/)
 - [밑바닥부터 시작하는 비트코인 - Youtube](https://www.youtube.com/playlist?list=PL6YYN0VdJzmA0l6oF7gxhH2NSLdjd__Zx)
+
+## 정오표
+| 위치                | From               | To               |
+| ------------------ |:-----------------:|:-----------------:|
+| 183페이지 4번째 줄  | p2pk에서는 잠금 스크립트에 있었지만 p2pk에서는 해제스크립트에  | p2pk에서는 잠금 스크립트에 있었지만 p2pkh에서는 해제스크립트에     |
