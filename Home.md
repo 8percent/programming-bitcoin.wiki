@@ -37,6 +37,7 @@
 | 76페이지 1번째 줄  | s_2  | s ^ 2  |
 | 104페이지 각주 5  | 참고로 p > n이다. 즉, 유한체의 원소 수가 원의 원소 수보다 많다.  | 참고로 p > n이다. 즉, 유한체의 원소 수가 군의 원소 수보다 많다.  |
 | 183페이지 4번째 줄  | p2pk에서는 잠금 스크립트에 있었지만 p2pk에서는 해제스크립트에  | p2pk에서는 잠금 스크립트에 있었지만 p2pkh에서는 해제스크립트에     |
+| 225페이지 그림 8-16 Stack그림 | <RedeemScript>/<signature1>/<signature2>/0  | <RedeemScript>/<signature2>/<signature1>/0      |
 | 359페이지 2번째 코드블록 6번째 줄  | 10.0 77.0  | 18.0 77.0     |
 
 참조: https://m.hanbit.co.kr/store/books/book_view.html?p_code=B2663064363
