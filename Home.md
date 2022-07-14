@@ -29,7 +29,7 @@
 - [Blockchain Demo](https://andersbrownworth.com/blockchain/)
 - [Blockchain Demo: Public, Private Key and Signing](https://andersbrownworth.com/blockchain/public-private-keys/)
 - [밑바닥부터 시작하는 비트코인 - Youtube](https://www.youtube.com/playlist?list=PL6YYN0VdJzmA0l6oF7gxhH2NSLdjd__Zx)
-- (https://kkarasavvas.com/assets/bitcoin-textbook.pdf)
+- [Another Bitcoin Textbook](https://kkarasavvas.com/assets/bitcoin-textbook.pdf)
 
 ## 정오표
 | 위치                | From               | To               |
